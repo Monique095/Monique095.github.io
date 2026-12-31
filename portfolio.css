@@ -984,7 +984,7 @@ nav .nav-menu summary::after,nav .nav-menu summary::before{content:none;display:
 .stage .shot:has(img[src*=summary]){padding:0;}.pj .stage img[src*=summary]{box-shadow:none;border-radius:0;}
 .band.b0 .stage .shot:has(img[src*=summary]){padding:0;}
 @media(max-width:980px){.demo.band,.demo.band.fl,.demo.band.b0{grid-template-columns:minmax(0,1fr);}.demo.band.fl>:first-child{order:0;}.demo.band>div:not(:first-child){max-width:680px;}.demo.band :is(.hdk,.eng,.fb,.emu){zoom:1;}}
-#projects .sub{border-top:0;margin-top:0;}
+#projects .sub{border-top:0;margin-top:0;}#projects.sec{padding-bottom:0;}
 
 /* type: Bricolage Grotesque for headings, Figtree for text */
 h1,h2,h3,h4,.logo,.hero-name,.sec-title,.con-h{letter-spacing:-.012em;font-synthesis:none;}
