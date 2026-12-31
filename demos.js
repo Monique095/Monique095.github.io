@@ -66,3 +66,11 @@ const sizeWatch=new ResizeObserver(place);sizeWatch.observe(cv);
 pick();
 }
 }
+
+{
+/* Back to top: shows after one screen of scrolling */
+const b=document.createElement('button');b.type='button';b.className='to-top';b.title='Back to top';b.setAttribute('aria-label','Back to top');
+b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>';
+b.onclick=()=>scrollTo({top:0});document.body.append(b);
+const see=()=>b.classList.toggle('on',scrollY>innerHeight*.8);addEventListener('scroll',see,{passive:true});see();
+}
