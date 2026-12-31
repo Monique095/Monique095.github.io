@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suidwes Media online shop | Monique Ferreira</title>
+<meta name="description" content="A fully Afrikaans online shop for a Namibian music and poetry artist.">
+<link rel="stylesheet" href="portfolio.css">
+</head>
+<body class="study">
+
+<nav>
+  <a class="logo" href="index.html">Monique Ferreira</a>
+  <div class="nav-links"><a class="nav-btn" href="index.html#profile">Profile</a><a class="nav-btn" href="index.html#projects">Projects</a><a class="nav-btn" href="index.html#skills">Skills</a><a class="nav-btn" href="index.html#experience">Experience</a><a class="nav-btn" href="index.html#contact">Contact</a>
+  <a class="nav-cv" href="Monique-Ferreira-CV.pdf" download>
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 1v9M5 7l3 3 3-3M2 11v2a1 1 0 001 1h10a1 1 0 001-1v-2"/></svg>
+    <span><span class="dl">Download </span>CV</span>
+  </a><details class="nav-menu"><summary><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M2 4.5h12M2 8h12M2 11.500h12"/></svg>Menu</summary><div class="nav-list"><a href="index.html#profile">Profile</a><a href="index.html#projects">Projects</a><a href="index.html#skills">Skills</a><a href="index.html#experience">Experience</a><a href="index.html#education">Education</a><a href="index.html#contact">Contact</a></div></details></div>
+</nav>
+
+<header class="cs-top"><div class="cs-in">
+  <a class="cs-back" href="index.html#projects"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg>All projects</a>
+  <p class="hero-tag" style="margin:0">Client site, Elyvex</p>
+  <h1>Suidwes Media online shop</h1>
+  <div class="hero-line"></div>
+  <p class="lede">An online shop for a Namibian Afrikaans music and poetry artist, built so the whole experience feels like the artist's own.</p>
+  <dl class="facts"><div><dt>Role</dt><dd>Developer</dd></div><div><dt>Built with</dt><dd>WordPress, WooCommerce, PHP, CSS</dd></div><div><dt>Platform</dt><dd>Web, desktop and mobile</dd></div><div><dt>Status</dt><dd>Completed. Open for all of 2026, closed when the artist retired</dd></div></dl>
+</div></header>
+
+<main>
+<section class="sec" style="padding-top:0"><div class="cs-in">
+<img class="cs-pic" src="images/suidwes-media.jpg" width="1309" height="775" alt="Suidwes Media homepage: an Afrikaans headline over a photo of a desert canyon"><p class="cs-cap">The homepage, December 2026.</p>
+</div></section>
+<section class="sec sec-alt"><div class="cs-in">
+<div class="cs-two"><div><h2>The problem</h2><p class="cs-p">The artist needed one place to sell music and poetry to an Afrikaans-speaking audience, with releases grouped the way fans browse them.</p></div><div><h2>My approach</h2><p class="cs-p">A WooCommerce store shaped around the artist's catalogue, with a fully Afrikaans, fully branded experience from the homepage to checkout. I also designed a separate app to run the shop, so a large catalogue can be added quickly.</p></div></div>
+</div></section>
+<section class="sec"><div class="cs-in">
+<div class="sec-hdr"><span class="sec-lbl">01</span><span class="sec-title">Inside the site</span></div>
+<div class="cs-wide cs-rule cs-first"><div class="cs-two"><h2>A bundle page I coded myself</h2><div><p class="cs-p">The standard WooCommerce product page couldn't show a bundle properly. I'd rather write my own code than add another plugin or outside library, so I wrote the whole page myself in PHP, CSS and JavaScript.</p><p class="cs-p">It shows the photos, the old and new price, every song in the bundle with its own link, the history behind the songs, reviews, and a slider with other bundles. Each part is my own shortcode, so one page works for every bundle in the shop, and each bundle gets a readable web address.</p><p class="mono">PHP, custom shortcodes, CSS, JavaScript</p></div></div><figure><div class="cs-fig"><img src="images/suidwes-bundle-page.jpg" width="1875" height="1662" alt="The bundle page for the Etosha collection: photo, title and price, with the four included songs and a slider of other bundles in front"></div><figcaption class="cs-cap">The Etosha bundle, December 2026. The buy button is gone because the shop has closed.</figcaption></figure></div><div class="cs-row"><div><h2>A poetry archive</h2><p class="cs-p">More than 600 poems in Afrikaans, German and English, imported in batches and sorted by language and place. Readers can search by word or filter by category.</p><p class="mono">WordPress imports, search, categories</p></div><img class="cs-pic" src="images/suidwes-poems.jpg" width="1309" height="759" alt="The poems page, with a search box and category filter under a desert sunset photo"></div><div class="cs-row flip"><div><h2>A look from the desert</h2><p class="cs-p">Dark brown, gold and cream come from the Namib landscape in the photos. Headings are set in Lora, and labels in Oswald.</p><p class="mono">Lora, Oswald</p></div><div class="cs-pal"><div style="background:#2a1800;color:#faf4e8">Dark brown<br>#2a1800</div><div style="background:#d68614;color:#201200">Gold<br>#d68614</div><div style="background:#faf4e8;color:#2a1800">Cream<br>#faf4e8</div></div></div>
+</div></section>
+<section class="sec sec-alt"><div class="cs-in">
+<div class="sec-hdr"><span class="sec-lbl">02</span><span class="sec-title">The app that runs the shop</span></div>
+<div class="cs-wide cs-rule cs-first"><div class="ft-two"><div><h2>Suidwes Uploader</h2><p class="cs-p">Adding a song in WooCommerce means a long product form, every single time, and a music shop has a lot of songs. So I designed a separate app that does the whole job: upload the music, snip the previews, build the bundles and clean up what doesn't sell. It's fully in Afrikaans, like the shop.</p><p class="cs-p">A single song takes one screen: title, cover, prices, MP3 and MP4, description and tags. The preview on the right shows how it will look in the shop before it is published to WooCommerce or saved as a draft.</p><p class="mono">WooCommerce REST API, bulk upload, audio previews, bundles</p></div><div class="ft"><div class="ft-c"><span class="sx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M7.500 8.500L12 4l4.500 4.500M4 15v3a2.500 2.500 0 002.500 2.500h11A2.500 2.500 0 0020 18v-3"/></svg></span><h3>Bulk uploader</h3><p>Whole folders of songs go up together, with their videos, covers and prices.</p></div><div class="ft-c"><span class="sx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6.500" r="2.700"/><circle cx="6" cy="17.500" r="2.700"/><path d="M20 5L8.300 16M8.300 8L20 19"/></svg></span><h3>Music snipper</h3><p>Cuts a clip of about 30 seconds from a song, so fans can listen before they buy.</p></div><div class="ft-c"><span class="sx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16v7.500a2 2 0 01-2 2H6a2 2 0 01-2-2zM3 7.500h18V11H3zM12 7.500v13M12 7.500C9 7.500 7.500 6.300 7.500 4.900S10.500 3 12 7.500c1.500-4.500 4.500-4 4.500-2.600S15 7.500 12 7.500z"/></svg></span><h3>Bundles app</h3><p>Groups songs into packs, sets the price and shows what the buyer saves.</p></div><div class="ft-c"><span class="sx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.500 7h15M9.500 7V4.500h5V7M6.500 7l.900 12a1.600 1.600 0 001.600 1.500h6a1.600 1.600 0 001.600-1.500l.900-12M10.300 11v5.500M13.700 11v5.500"/></svg></span><h3>Clean-up</h3><p>Finds songs that never sold and old drafts, and removes them in one go.</p></div></div></div><figure><div class="cs-fig"><img src="images/suidwes-uploader.jpg" width="1904" height="1204" alt="Suidwes Uploader: a form for a new song with cover, prices and files, and a preview of the product on the right"></div><figcaption class="cs-cap">Adding one song. Shown with sample data.</figcaption></figure></div><div class="cs-row"><div><h2>The bulk uploader</h2><p class="cs-p">Drop in a folder per song and the tool matches each MP3 with its MP4 and cover. A table shows what is ready and what is missing before anything goes online.</p><p class="cs-p">Descriptions and tags can be filled in for every song, and a whole batch can be saved as drafts first.</p><p class="mono">Bulk upload, file matching, drafts</p></div><figure><div class="cs-fig"><img src="images/suidwes-bulk.jpg" width="1904" height="1204" alt="The bulk upload screen: a drop area for folders and a table of five songs with their files, prices and status"></div><figcaption class="cs-cap">Bulk upload, with one song missing its MP4.</figcaption></figure></div><div class="cs-row flip"><div><h2>The bundles app</h2><p class="cs-p">It suggests packs from the catalogue, such as a starter pack, a themed series or a gift. Pick one and the songs, price and saving are filled in, ready to change.</p><p class="cs-p">A preview shows the finished bundle as fans will see it, with the normal price next to the bundle price.</p><p class="mono">Suggestions, pricing, preview</p></div><figure><div class="cs-fig"><img src="images/suidwes-bundles.jpg" width="1904" height="1204" alt="The bundle builder: five suggested bundles on the left and a preview of the Namib Reeks bundle at R55 on the right"></div><figcaption class="cs-cap">A suggested bundle and its preview.</figcaption></figure></div>
+</div></section>
+<section class="sec"><div class="cs-in">
+<div class="sec-hdr"><span class="sec-lbl">03</span><span class="sec-title">What else I built</span></div>
+<div class="cs-grid"><div class="cs-card"><h3>Playlist display</h3><p>Tracks shown as playlists on product pages.</p></div><div class="cs-card"><h3>Related products</h3><p>Sliders that lead fans to more of the catalogue.</p></div><div class="cs-card"><h3>Shop filter and PayFast</h3><p>Filters by price, category and language, with PayFast at checkout.</p></div><div class="cs-card"><h3>Custom shortcodes</h3><p>Reusable blocks the artist can place across the site.</p></div></div>
+</div></section>
+
+</main>
+
+<section class="cs-next"><div class="cs-in">
+  <div><p>Next project</p><h2><a href="case-ar-trace.html">AR Trace, a tracing app for artists&nbsp;→</a></h2></div>
+  <a class="btn-out" href="index.html#projects">Back to all projects</a>
+</div></section>
+<footer>© 2026 Monique Ferreira &nbsp;·&nbsp; Full Stack Developer &nbsp;·&nbsp; Bloemfontein, South Africa</footer>
+
+<script src="demos.js"></script>
+<script>(function(){var m=document.querySelector(".nav-menu");document.addEventListener("click",function(e){if(!m.contains(e.target)||e.target.closest(".nav-list a"))m.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;m.querySelector("summary").focus()}})})()</script>
+</body>
+</html>

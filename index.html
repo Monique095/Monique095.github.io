@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monique Ferreira</title>
+<meta name="claude:search" content="Portfolio website of Monique Ferreira, a full stack developer. Websites, online shops and her own apps, including a tracing app for artists and a bird app for Southern Africa. Light off-white page with teal accents and large serif headings. Also: developer portfolio, online CV, personal site.">
+<meta name="description" content="Monique Ferreira, full stack developer in Bloemfontein, South Africa. I design and build websites, online shops and apps.">
+<link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+<nav>
+  <button class="logo" onclick="scrollTo(0,0)">Monique Ferreira</button>
+  <div class="nav-links">
+    <button class="nav-btn" onclick="goto('profile')">Profile</button>
+    <button class="nav-btn" onclick="goto('projects')">Projects</button>
+    <button class="nav-btn" onclick="goto('skills')">Skills</button>
+    <button class="nav-btn" onclick="goto('experience')">Experience</button>
+    <button class="nav-btn" onclick="goto('education')">Education</button>
+    <button class="nav-btn" onclick="goto('contact')">Contact</button>
+    <button class="nav-cv" onclick="dlCV()">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 1v9M5 7l3 3 3-3M2 11v2a1 1 0 001 1h10a1 1 0 001-1v-2"/></svg>
+      <span><span class="dl">Download </span>CV</span>
+    </button>
+  <details class="nav-menu"><summary><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M2 4.5h12M2 8h12M2 11.500h12"/></svg>Menu</summary><div class="nav-list"><a href="#profile">Profile</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></div></details></div>
+</nav>
+
+<div class="hero">
+  <div>
+    <p class="hero-tag">Full Stack Developer &nbsp;·&nbsp; Bloemfontein, South Africa<br>Open to remote positions</p>
+    <h1 class="hero-name">Monique<strong>Ferreira.</strong></h1>
+    <div class="hero-line"></div>
+    <p class="hero-bio">
+      <strong>5+ years</strong> building web platforms, internal tools and client products. I design and build <strong>websites, shops and apps</strong>, from the database to the screen, on desktop and mobile.
+    </p>
+    <p class="hero-now">Built so far: <b id="role">a bird app for Southern Africa</b></p>
+    <div class="hero-actions">
+      <a href="mailto:fmonique095@gmail.com" class="btn-main">Get in Touch →</a>
+      <button class="btn-out" onclick="dlCV()">Download CV ↓</button>
+      <a href="https://linkedin.com/in/monique-ferreira-93a1821b5" class="btn-out">LinkedIn ↗</a>
+    </div>
+  </div>
+  <div class="photo-col">
+    <div class="photo-frame">
+      <img src="images/monique.jpg" alt="Monique Ferreira"/>
+      <div class="photo-corner"></div>
+    </div>
+    <div class="stats-bar">
+      <div class="stat"><div class="stat-n">5+</div><div class="stat-l">Years</div></div>
+      <div class="stat"><div class="stat-n">4</div><div class="stat-l">Microsoft exams</div></div>
+      <div class="stat"><div class="stat-n">Lead</div><div class="stat-l">From intern</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="ticker"><div class="ticker-track" id="ttrack"></div></div>
+
+<section class="sec" id="profile">
+  <div class="sec-in">
+    <div class="sec-hdr reveal"><span class="sec-lbl">01</span><span class="sec-title">Profile</span></div>
+    <div class="pcols">
+      <p class="ptxt reveal d1">I started at Bitcube as an intern straight out of college and worked up to <strong>Team Lead</strong>, where I also managed the projects: leading junior developers, planning sprints, reviewing code and working directly with clients. Today I work at a law firm as a web developer, where I run <strong>several projects on my own</strong> and share the rest with the team.</p>
+      <p class="ptxt reveal d2">I like work that's complex enough to need real thought, and I don't stop until it <strong>looks good and works well</strong>. I'd rather <strong>write my own code</strong> than add a plugin or an outside library, so I know exactly how everything works. I'm also happy to learn new programming languages. On the side I run Elyvex, a small studio for client sites and my own apps.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="projects">
+  <div class="sec-in">
+    <div class="sec-hdr reveal"><span class="sec-lbl">02</span><span class="sec-title">Projects</span></div>
+<div class="pj">
+<article class="demo band b8 fl first">
+    <div><p class="mono">My own studio</p><h3>Elyvex, the website and the invoicing behind it</h3>
+      <p>Elyvex is my studio for client sites and my own apps. I designed the brand and built the website, and I also built the system that runs the business side. It keeps my clients, quotes and invoices in one place, turns an accepted quote into an invoice in one click and makes the PDF. The home page shows what is late, what still needs an invoice and which quotes are about to expire.</p>
+      <p class="tech">Astro, TypeScript, Supabase, Cloudflare, Figma</p>
+      <a class="go-case" href="https://elyvex.co.za" target="_blank" rel="noopener">Visit elyvex.co.za →</a>
+      <p class="note">The clients and amounts in the picture are sample data.</p>
+    </div>
+    <div><img class="band-img flat" src="images/elyvex-band.webp" width="1820" height="1404" alt="The Elyvex website, and in front the invoicing home page with unpaid invoices and open quotes, and a finished invoice as a PDF"></div>
+  </article>
+  <article class="demo band b4">
+    <div><p class="mono">My own mobile app</p><h3>AR Trace, a tracing app for artists</h3>
+      <p>Trace any image onto paper through your phone's camera, then tap a colour and the app tells you how to mix it in paint. I paint too.</p>
+      <p class="tech">React Native, Expo</p>
+      <a class="go-case" href="case-ar-trace.html">Read the case study →</a><p class="note">Bird photo: Bernard Dupont (<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>).</p></div>
+    <div><img class="band-img flat" src="images/ar-trace-band.webp" width="1820" height="1456" alt="AR Trace on three phones: mixing a colour, tracing a bird through the camera, and a card of saved colours"></div>
+  </article>
+  <article class="demo band b11 fl">
+    <div><p class="mono">My own mobile app</p><h3>Kuifi, a bird app for Southern Africa</h3>
+      <p>Hold up your phone and it tells you which bird is singing, or take a photo and it names it. It works without internet and knows 811 birds in English and Afrikaans. You collect the birds you find, play a daily quiz and compete with friends in a clan.</p>
+      <p class="tech">React Native, Expo, TypeScript, SQLite, Supabase</p>
+      <a class="go-case" href="case-kuifi.html">Read the case study →</a>
+      <p class="note">Bird photos: Bernard Dupont (<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>).</p>
+    </div>
+    <div><img class="band-img flat" src="images/kuifi-band.webp" width="1820" height="1456" alt="Kuifi on three phones: the card of a lilac-breasted roller, the home page with the bird of the day, and a clan with its members"></div>
+  </article>
+  <article class="demo band b6">
+    <div><p class="mono">Client site, Elyvex</p><h3>Suidwes Media, an Afrikaans online shop</h3>
+      <p>A fully Afrikaans shop for a Namibian music and poetry artist, with playlists, more than 600 poems and a bundle page I coded myself. I also designed Suidwes Uploader, a separate app to run the shop. It uploads songs in bulk, snips a short preview from each one and groups them into bundles. The shop was open for the whole of 2026 and closed when the artist retired.</p>
+      <p class="tech">WordPress, WooCommerce, PHP, CSS</p>
+      <a class="go-case" href="case-suidwes-media.html">Read the case study →</a>
+    </div>
+    <div><img class="band-img flat" src="images/suidwes-band.webp" width="1680" height="1296" alt="The Suidwes Media homepage, and in front the Suidwes Uploader with a new song and its preview"></div>
+  </article>
+  <article class="demo band b12 fl">
+    <div><p class="mono">My own desktop app</p><h3>Elycraft, a companion for our Minecraft world</h3>
+      <p>I made this for my own world and the people who play in it. It connects to the game and draws a live map as we walk, with everyone on it. A guide ticks off its own steps when you collect or build something, and there are quests, badges and building guides with pictures. It also has its own skins, 12 characters in two packs, ready to wear in the game.</p>
+      <p class="tech">Electron, Node.js, JavaScript, WebSockets, Cloudflare Workers</p>
+      <p class="note">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+    </div>
+    <div><img class="band-img flat" src="images/elycraft-band.webp" width="1820" height="1469" alt="Elycraft: the live map on desktop and the guide on a phone, with seven of its Minecraft skins standing in front, from a strawberry picnic dress to a star wizard"></div>
+  </article>
+  <article class="demo band b9">
+    <div><p class="mono">My own mobile app, in progress</p><h3>DoenDit, chores that feel like a game</h3>
+      <p>A family app in Afrikaans, also in English, isiZulu and Sesotho. Children tick off routines and missions, earn XP and gold, and swap the gold for rewards in the family’s own shop. Parents set the tasks, approve the work and see how everyone is doing.</p>
+      <p class="tech">React Native, Expo, TypeScript, Firebase</p>
+    </div>
+    <div><img class="band-img flat" src="images/doendit-band.webp" width="1820" height="1456" alt="DoenDit on three phones: today’s routine, a child’s home screen with XP and a nine day streak, and the reward shop"></div>
+  </article>
+  <article class="demo band b10 fl">
+    <div><p class="mono">My own desktop app, in progress</p><h3>Elyvex Enhance, better photos in one batch</h3>
+      <p>Drop in a whole batch of photos and choose how to improve them. One option uses AI to bring back fine detail. The other sharpens them on your own computer, so nothing is uploaded. Then compare before and after, and export.</p>
+      <p class="tech">Electron, React, TypeScript, Gemini API, Real-ESRGAN</p>
+    </div>
+    <div><img class="band-img flat" src="images/enhance-band.webp" width="1820" height="1404" alt="Elyvex Enhance: the start screen with an example photo before and after, and in front four photos ready to be enhanced"></div>
+  </article>
+</div>
+    <div class="proj-grid" id="pgrid" hidden style="display:none"></div>
+  </div>
+</section>
+
+<section class="sec" id="skills">
+  <div class="sec-in">
+    <div class="sec-hdr reveal"><span class="sec-lbl">03</span><span class="sec-title">Technical Skills</span></div>
+    <!--sk--><div class="sx-grid"><div class="sx reveal d1"><span class="sx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.700 3.100 3 7 3s7-1.300 7-3V6M5 12c0 1.700 3.100 3 7 3s7-1.300 7-3"/></svg></span><h3>Back end</h3><p>The data and logic behind everything I build.</p><ul><li>C#</li><li>ASP.NET Core</li><li>ASP.NET WebForms</li><li>SQL Server</li><li>REST APIs</li></ul></div><div class="sx reveal d2"><span class="sx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M10 12.500L7.500 15l2.500 2.500M14 12.500l2.500 2.500-2.500 2.500"/></svg></span><h3>Front end</h3><p>Websites, dashboards and admin systems.</p><ul><li>JavaScript</li><li>TypeScript</li><li>React</li><li>HTML &amp; CSS</li></ul></div><div class="sx reveal d3"><span class="sx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.500" width="10" height="19" rx="2.800"/><path d="M11 18.500h2"/></svg></span><h3>Mobile</h3><p>My own apps, and phone layouts for every key screen.</p><ul><li>React Native</li><li>Expo</li><li>.NET MAUI</li></ul></div><div class="sx reveal d1"><span class="sx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 12.500l9 5 9-5M3 17l9 5 9-5"/></svg></span><h3>Platforms</h3><p>Online shops, client sites and intranets.</p><ul><li>DNN</li><li>WordPress</li><li>WooCommerce</li><li>Shopify</li><li>Azure</li></ul></div><div class="sx reveal d2"><span class="sx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4.500L16 4.500a2.100 2.100 0 013 0l.500.500a2.100 2.100 0 010 3L8.500 19zM14 6.500l3.500 3.500"/></svg></span><h3>Design</h3><p>From the first wireframe to emails that work in Outlook.</p><ul><li>Figma</li><li>Design systems</li><li>Email templates</li></ul></div><div class="sx reveal d3"><span class="sx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.900 5.600L19.500 10.500l-5.600 1.900L12 18l-1.900-5.600L4.500 10.500l5.600-1.900zM19 16.500v4M17 18.500h4"/></svg></span><h3>Tools and AI</h3><p>What I work with every day.</p><ul><li>Git</li><li>Telerik</li><li>Claude</li><li>Cursor</li></ul></div></div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="experience">
+  <div class="sec-in">
+    <div class="sec-hdr reveal"><span class="sec-lbl">04</span><span class="sec-title">Work Experience</span></div>
+    <div class="tl" id="tl"><div class="tl-rule"></div></div>
+  </div>
+</section>
+
+<section class="sec" id="education">
+  <div class="sec-in">
+    <div class="sec-hdr reveal"><span class="sec-lbl">05</span><span class="sec-title">Education and certifications</span></div>
+    <!--ed--><div class="ed">
+      <div class="ed-c now reveal d1"><span class="sx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.500C10 5 7 4.500 3.500 4.500v13c3.500 0 6.500.500 8.500 2 2-1.500 5-2 8.500-2v-13C17 4.500 14 5 12 6.500zM12 6.500v13"/></svg></span><div><p class="ed-y">Learning now</p><h3>The AI Engineer Course 2026: Complete AI Engineer Bootcamp</h3><p class="ed-o">Udemy, in progress</p></div><ul class="ed-t"><li>Python</li><li>LLMs</li><li>LangChain</li></ul></div>
+      <div class="ed-c big reveal d1"><div class="ed-h"><span class="sx-ic ms"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="8.500" height="8.500" fill="#f25022"/><rect x="10.500" y="1" width="8.500" height="8.500" fill="#7fba00"/><rect x="1" y="10.500" width="8.500" height="8.500" fill="#00a4ef"/><rect x="10.500" y="10.500" width="8.500" height="8.500" fill="#ffb900"/></svg></span><div><h3>MCSD: Software Development</h3><p class="ed-o">CTU Training Solutions</p></div></div>
+        <p class="ed-y">2020, Microsoft exams</p><ul class="ed-l"><li><span>70-486</span><b>Developing ASP.NET MVC Web Applications</b></li><li><span>70-487</span><b>Developing Microsoft Azure and Web Services</b></li></ul>
+        <p class="ed-y">2019, Foundation exams</p><ul class="ed-l"><li><span>480</span><b>HTML5, JavaScript and CSS3</b></li><li><span>761</span><b>Querying Data with Transact-SQL</b></li></ul></div>
+      <div class="ed-c reveal d2"><div class="ed-h"><span class="sx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.500 8h13l1 12.500h-15zM8.500 10.500V7a3.500 3.500 0 017 0v3.500"/></svg></span><div><h3>Shopify Foundations</h3><p class="ed-o">Shopify certifications</p></div></div><ul class="ed-l"><li class="one"><b>Shopify Plus</b></li><li class="one"><b>POS and Retail</b></li><li class="one"><b>Cross Border Selling</b></li></ul></div>
+      <div class="ed-c reveal d3"><div class="ed-h"><span class="sx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.500L2.500 9.500l9.500 5 9.500-5zM6.500 11.800V17c1.500 1.300 3.400 2 5.500 2s4-.700 5.500-2v-5.200M21.500 9.500V15"/></svg></span><div><h3>Grade 12, NSC Certificate</h3><p class="ed-o">High School Jim Fouche, 2018</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CV DOWNLOAD BANNER -->
+<div class="cv-section">
+  <p>Want a copy of Monique's full CV?</p>
+  <button class="cv-dl-btn" onclick="dlCV()">
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 1v9M5 7l3 3 3-3M2 11v2a1 1 0 001 1h10a1 1 0 001-1v-2"/></svg>
+    Download CV (PDF)
+  </button>
+</div>
+
+<section class="con" id="contact">
+  <div class="con-in">
+    <h2 class="con-h reveal">
+      Let's build<br/><em>something great.</em>
+    </h2>
+    <div class="cgrid">
+      <div class="reveal d1"><div class="clbl">Email</div><a href="mailto:fmonique095@gmail.com" class="cval">fmonique095@gmail.com</a></div>
+      <div class="reveal d3"><div class="clbl">LinkedIn</div><a href="https://linkedin.com/in/monique-ferreira-93a1821b5" class="cval">/monique-ferreira</a></div>
+      <div class="reveal d4"><div class="clbl">Studio</div><a href="https://elyvex.co.za" class="cval">elyvex.co.za</a></div>
+    </div>
+  </div>
+</section>
+<footer>© 2026 Monique Ferreira &nbsp;·&nbsp; Full Stack Developer &nbsp;·&nbsp; Bloemfontein, South Africa</footer>
+
+<script src="demos.js"></script>
+<script>
+const goto=id=>document.getElementById(id)?.scrollIntoView({behavior:'smooth'});
+
+// CV DOWNLOAD: the PDF sits next to this file
+const CV_FILE = 'Monique-Ferreira-CV.pdf';
+function dlCV(){
+  const link=document.createElement('a');
+  link.href=CV_FILE;
+  link.download='Monique_Ferreira_CV.pdf';
+  link.click();
+}
+
+const EXP=[
+  {role:'Web Developer',company:'PH Attorneys',period:'Nov 2024 – Present',current:true,
+   pts:['Build and maintain internal web systems in C#, ASP.NET, DNN and SQL Server.',
+        'Run several projects on my own, from the database to the design, and share the rest with the team.',
+        'Lead the design system and the user interface work.']},
+  {role:'Founder & Full Stack Developer',company:'Elyvex, my own independent studio (part-time)',period:'2026 – Present',current:true,
+   pts:['Design, build and host client sites and my own products, from first idea to launch.',
+        'Built Suidwes Media, a fully Afrikaans WooCommerce shop with bundles, playlists and bulk uploads.',
+        'Built AR Trace, a camera tracing app in React Native and Expo.',
+        'Built Kuifi, a bird app for Southern Africa, in React Native, Expo and Supabase.',
+        'Built Elycraft, a Minecraft companion app for Windows, with a live map and its own skins.',
+        'Building DoenDit, a family chore app in React Native, Expo and Firebase.',
+        'Built the system that runs the studio: clients, quotes, invoices and PDFs.']},
+  {role:'Team Lead',company:'Bitcube',period:'Apr 2023 – Oct 2024',
+   pts:['Also worked as project manager: planned the sprints, was the main contact for clients and owned testing before each release.',
+        'Led a Shopify project for an international client, including the Stripe payments.',
+        'Led and mentored junior developers, reviewed their code and set the technical direction.',
+        'Helped an international graphic designer with Figma wireframes and prototypes.',
+        'Promoted one month after becoming Intermediate Developer.']},
+  {role:'Intermediate Developer',company:'Bitcube',period:'Mar 2023 – Apr 2023',
+   pts:['Shopify storefronts with Liquid templating and Shopify APIs.',
+        'Dynamic UI components with React and TypeScript.']},
+  {role:'Junior Developer',company:'Bitcube',period:'Mar 2021 – Feb 2023',
+   pts:['Built and maintained client-facing web applications in production.',
+        'Developed strong habits in Git, code review and agile collaboration.']},
+];
+
+const PROJECTS=[
+  ];
+
+const TICKER=['C#','PHP','JavaScript','TypeScript','SQL Server','WordPress','WooCommerce','DNN','React Native','.NET MAUI','Firebase','Azure','React','Figma','REST APIs','Tailwind CSS','Telerik','Git'];
+
+// Ticker
+const tt=document.getElementById('ttrack');
+[...TICKER,...TICKER].forEach(s=>{const el=document.createElement('span');el.className='tick-item';el.innerHTML='<span class="tick-sep">◆</span>'+s;tt.appendChild(el);});
+
+// Timeline
+const tl=document.getElementById('tl');
+EXP.forEach((j,i)=>{
+  const el=document.createElement('div');
+  el.className='tl-row reveal d'+(Math.min(i+1,5));
+  const ac=j.current?'#0d7a6e':'#e0ddd6';
+  const tc=j.current?'#0d7a6e':'#7a7569';
+  el.innerHTML=`
+    <div class="tl-meta">
+      <div class="tl-period" style="color:${tc}">${j.period}</div>
+      ${j.current?'<span class="tl-now">NOW</span>':''}
+    </div>
+    <div class="tl-body">
+      <div class="tl-dot" style="background:${ac};border-color:${tc}"></div>
+      <div class="tl-role">${j.role}</div>
+      <div class="tl-co" style="color:${tc}">${j.company}</div>
+      <ul class="tl-pts">${j.pts.map(p=>'<li class="tl-pt">'+p+'</li>').join('')}</ul>
+    </div>`;
+  tl.appendChild(el);
+});
+
+// Projects
+const pg=document.getElementById('pgrid');
+PROJECTS.forEach((p,i)=>{
+  const el=document.createElement('div');
+  el.className='pcard reveal d'+(Math.min(i+1,5));
+  if(p.img) el.classList.add('wide');
+  if(p.page) el.onclick=e=>{if(!e.target.closest('a')) location.href=p.page;};
+  if(!p.url&&!p.page) el.style.cursor='default';
+  if(p.url) el.onclick=()=>window.open(p.url,'_blank');
+  el.innerHTML=`
+    <div class="pcard-top"></div>
+    ${p.img?`<img class="pimg" src="${p.img}" alt="${p.alt}">`:''}
+    <div class="ph">
+      <div class="pname">${p.name}</div>
+      <span class="pbadge" style="color:${p.badge.c};border-color:${p.badge.c};background:${p.badge.c}18">${p.badge.l}</span>
+    </div>
+    <div class="ptype">${p.type}</div>
+    <p class="pdesc">${p.desc}</p>
+    <div class="ptech">${p.tech.map(t=>'<span class="tchip">'+t+'</span>').join('')}</div>
+    ${p.page?'<a href="'+p.page+'" class="plink">Read the case study →</a>':''}
+    ${p.url?'<a href="'+p.url+'" target="_blank" class="plink" onclick="event.stopPropagation()">View Live →</a>':''}`;
+  pg.appendChild(el);
+});
+
+// Scroll reveal
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');obs.unobserve(e.target);}});
+},{threshold:.08,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.reveal').forEach(e=>obs.observe(e));
+</script>
+<script>(function(){var m=document.querySelector(".nav-menu");document.addEventListener("click",function(e){if(!m.contains(e.target)||e.target.closest(".nav-list a"))m.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;m.querySelector("summary").focus()}})})()</script>
+</body>
+</html>

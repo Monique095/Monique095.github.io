@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kuifi, a bird app for Southern Africa | Monique Ferreira</title>
+<meta name="description" content="A phone app that names birds by their sound or a photo, in English and Afrikaans.">
+<link rel="stylesheet" href="portfolio.css">
+</head>
+<body class="study">
+
+<nav>
+  <a class="logo" href="index.html">Monique Ferreira</a>
+  <div class="nav-links"><a class="nav-btn" href="index.html#profile">Profile</a><a class="nav-btn" href="index.html#projects">Projects</a><a class="nav-btn" href="index.html#skills">Skills</a><a class="nav-btn" href="index.html#experience">Experience</a><a class="nav-btn" href="index.html#contact">Contact</a>
+  <a class="nav-cv" href="Monique-Ferreira-CV.pdf" download>
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 1v9M5 7l3 3 3-3M2 11v2a1 1 0 001 1h10a1 1 0 001-1v-2"/></svg>
+    <span><span class="dl">Download </span>CV</span>
+  </a><details class="nav-menu"><summary><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M2 4.5h12M2 8h12M2 11.500h12"/></svg>Menu</summary><div class="nav-list"><a href="index.html#profile">Profile</a><a href="index.html#projects">Projects</a><a href="index.html#skills">Skills</a><a href="index.html#experience">Experience</a><a href="index.html#education">Education</a><a href="index.html#contact">Contact</a></div></details></div>
+</nav>
+
+<header class="cs-top"><div class="cs-in">
+  <a class="cs-back" href="index.html#projects"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg>All projects</a>
+  <p class="hero-tag" style="margin:0">My own mobile app</p>
+  <h1>Kuifi, a bird app for Southern Africa</h1>
+  <div class="hero-line"></div>
+  <p class="lede">A phone app that names a bird from its song or a photo, and turns birdwatching into something you do with friends.</p>
+  <dl class="facts"><div><dt>Role</dt><dd>Designer and developer</dd></div><div><dt>Built with</dt><dd>React Native, Expo, TypeScript</dd></div><div><dt>Data</dt><dd>SQLite on the phone, Supabase</dd></div><div><dt>Status</dt><dd>Finished</dd></div></dl>
+</div></header>
+
+<main>
+<section class="sec" style="padding-top:0"><div class="cs-in">
+<figure><div class="cs-fig"><img src="images/kuifi-hero.jpg" width="2080" height="1352" alt="Three phones: the bird card of a lilac-breasted roller, the home page with the bird of the day, and a list of birds"></div><figcaption class="cs-cap">The app in December 2026, shown with sample data. Bird photos: Bernard Dupont (<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>).</figcaption></figure>
+</div></section>
+<section class="sec sec-alt"><div class="cs-in">
+<div class="cs-two"><div><h2>The problem</h2><p class="cs-p">Out in the veld you often hear a bird before you see it, and there may be no signal to look it up.</p><p class="cs-p">Bird apps made for the whole world also seldom give the Afrikaans names people here grew up with.</p></div><div><h2>My approach</h2><p class="cs-p">Put the whole bird guide on the phone, so looking up and identifying a bird works without internet.</p><p class="cs-p">Give people a reason to come back: cards to collect, a short quiz every day, and clans to play in with family and friends.</p></div></div>
+</div></section>
+<section class="sec"><div class="cs-in">
+<div class="sec-hdr"><span class="sec-lbl">01</span><span class="sec-title">Inside the app</span></div>
+<div class="cs-wide cs-rule cs-first"><div class="cs-two"><h2>Listen, collect and play</h2><div><p class="cs-p">Press Listen and the app shows which birds are singing. You can also take a photo or choose one. Every bird you find becomes a card in your collection. There are 811 birds in the app, in English and Afrikaans.</p><p class="cs-p">A clan is a group of friends, open or private, with its own leaderboard. There are also bird walks, a wish list, badges and folders for your own photos.</p><p class="mono">On-device sound and photo models, offline database, accounts, clans</p></div></div><figure><div class="cs-fig"><img src="images/kuifi-more.jpg" width="2080" height="1144" alt="Four phones: listening for birds, the card of a crested barbet, the daily quiz, and a clan with its members"></div><figcaption class="cs-cap">Listen, a bird card, the daily quiz and a clan. Names and scores are sample data.</figcaption></figure></div>
+</div></section>
+<section class="sec sec-alt"><div class="cs-in">
+<div class="sec-hdr"><span class="sec-lbl">02</span><span class="sec-title">How it works</span></div>
+<div class="cs-grid three"><div class="cs-card"><h3>Works without signal</h3><p>The sound and photo models run on the phone itself, and so does the bird guide in SQLite.</p></div><div class="cs-card"><h3>Accounts and clans</h3><p>Supabase looks after the logins, the clans and the leaderboard.</p></div><div class="cs-card"><h3>Two languages</h3><p>The bird names come in English and Afrikaans, so you can use the one you know.</p></div></div>
+</div></section>
+
+</main>
+
+<section class="cs-next"><div class="cs-in">
+  <div><p>Next project</p><h2><a href="case-suidwes-media.html">Suidwes Media online shop&nbsp;→</a></h2></div>
+  <a class="btn-out" href="index.html#projects">Back to all projects</a>
+</div></section>
+<footer>© 2026 Monique Ferreira &nbsp;·&nbsp; Full Stack Developer &nbsp;·&nbsp; Bloemfontein, South Africa</footer>
+
+<script src="demos.js"></script>
+<script>(function(){var m=document.querySelector(".nav-menu");document.addEventListener("click",function(e){if(!m.contains(e.target)||e.target.closest(".nav-list a"))m.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;m.querySelector("summary").focus()}})})()</script>
+</body>
+</html>
