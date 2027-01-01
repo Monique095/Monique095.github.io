@@ -993,6 +993,7 @@ body>nav{background:#fff;backdrop-filter:none;}
 #projects.sec{padding-bottom:0;}
 #projects .sec-hdr{border-bottom:1px solid var(--border);margin-bottom:3rem;}
 .demo.band.first{margin-top:0;}
+.hero-loc{display:flex;align-items:center;gap:.5em;}.hero-loc+.hero-loc{margin-top:.3em;}.hero-loc svg{width:1.35em;height:1.35em;flex:none;margin-left:-.15em;}
 :root{--hd-y:3rem;--bg:#faf9f7;}
 @media(max-width:768px){:root{--hd-y:2.5rem;}}
 .sec{padding-top:var(--hd-y);padding-bottom:var(--hd-y);}
